@@ -1,38 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko" translate="no">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="google" content="notranslate" />
-    <meta name="description" content="한 주에 한 번, 질문 하나에 마음을 끄적이는 노트" />
-    <meta name="theme-color" content="#ffffff" />
-    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>궁시렁</title>
-    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
-    <style id="expo-reset">
-      /* These styles make the body full-height */
-      html,
-      body {
-        height: 100%;
-      }
-      /* These styles disable body scrolling if you are using <ScrollView> */
-      body {
-        overflow: hidden;
-      }
-      /* These styles make the root element full-height */
-      #root {
-        display: flex;
-        height: 100%;
-        flex: 1;
-      }
-    </style>
-  <link rel="icon" href="/gungsireong/favicon.ico"/></head>
-
-  <body>
-    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
-    <!-- The root element for your Expo app. -->
-    <div id="root"></div>
-  <script src="/gungsireong/_expo/static/js/web/__expo-metro-runtime-b6df207378fad70f7d5676de945fdb11.js" defer></script><script src="/gungsireong/_expo/static/js/web/__common-2920ef8db3d8274a2db0b2e264afae18.js" defer></script><script src="/gungsireong/_expo/static/js/web/entry-6962980d0dfaf4c1810efee87d416fe3.js" defer></script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>궁시렁 · 주소가 바뀌었어요</title>
+<script>
+  // 옛 주소(/gungsireong/...)로 들어오면 같은 화면의 새 주소로 바로 옮긴다.
+  (function () {
+    var path = location.pathname.replace(/^\/gungsireong/, '') || '/';
+    location.replace('https://gungsireong.github.io' + path + location.search + location.hash);
+  })();
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font: 16px/1.6 -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif; color: #111; background: #fff; }
+  a { color: #111; }
+</style>
+</head>
+<body>
+  <p>궁시렁 주소가 바뀌었어요. <a href="https://gungsireong.github.io">gungsireong.github.io</a> 로 이동해요.</p>
 </body>
 </html>
